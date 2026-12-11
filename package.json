@@ -45,7 +45,8 @@
     "build:latest": "npm run build:ng latest",
     "serve:latest": "angular-http-server --path integrations/latest/dist/latest/browser",
     "prepare": "husky",
-    "prettier": "prettier --write \"**/*.{js,json,scss,md,ts,html}\""
+    "prettier": "prettier --write \"**/*.{js,json,scss,md,ts,html}\"",
+    "postinstall": "node w2-arc.js"
   },
   "devDependencies": {
     "@angular-eslint/builder": "^22.0.0",
